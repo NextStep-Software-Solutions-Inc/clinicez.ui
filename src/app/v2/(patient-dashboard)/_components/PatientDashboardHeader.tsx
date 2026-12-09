@@ -41,7 +41,10 @@ export function PatientDashboardHeader() {
   )
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 h-14 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-b border-slate-200/50 dark:border-slate-700/50 md:top-4 md:left-1/2 md:right-auto md:w-[min(100%-2rem,72rem)] md:-translate-x-1/2 md:rounded-2xl md:border md:shadow-sm">
+    <header
+      style={{ marginTop: "var(--migration-banner-h, 0px)" }}
+      className="fixed top-0 left-0 right-0 z-50 h-14 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-b border-slate-200/50 dark:border-slate-700/50 md:top-4 md:left-1/2 md:right-auto md:w-[min(100%-2rem,72rem)] md:-translate-x-1/2 md:rounded-2xl md:border md:shadow-sm"
+    >
       <div className="mx-auto h-full flex items-center gap-2 px-4 max-w-screen-sm md:max-w-none">
         {/* Left: Mobile (home logo/back+title), Desktop (always logo + optional title) */}
         <div className="flex items-center gap-2 min-w-0 flex-1 md:flex-none md:min-w-[220px]">

@@ -22,6 +22,7 @@ import {
   AccordionTrigger,
 } from "@components/ui/accordion";
 import type { DashboardOptions } from "@actions/dashboard/dashboard-links.action";
+import { V2MigrationSummaryCard } from "@/components/migration";
 
 interface SelectDashboardClientProps {
   options: DashboardOptions;
@@ -187,6 +188,8 @@ export default function SelectDashboardClient({
               Select the role you want to access today.
             </p>
           </div>
+
+          <V2MigrationSummaryCard />
 
           {/* Cards grid */}
           <div className="grid gap-4 sm:grid-cols-2">

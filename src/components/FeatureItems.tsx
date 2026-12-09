@@ -52,13 +52,6 @@ const heroTitle: HeroFeatureSet[] = [
         "Complete healthcare management system that simplifies appointment booking, patient records, and clinic operations. Proven effective with our educational healthcare partner.",
       button: [
         {
-          description: "Register Now",
-          href: "/tenants/register",
-          icon: null,
-          variant: "default",
-          style: "",
-        },
-        {
           description: "Watch free demo",
           href: "https://www.youtube.com/@ClinicEZ",
           icon: <FaCirclePlay fill="hsl(var(--primary)" size={24} />,
@@ -381,17 +374,6 @@ export const HeroTitle = ({
       <p className="text-center lg:text-left text-6xl font-extrabold tracking-wider text-gray-500">
         Optimized Healthcare Management System
       </p>
-
-      <ConditionalRender condition={!authenticated}>
-        <div className="flex md:block items-center flex-col">
-          <Link href="/tenants/register">
-            <Button size="lg" className="mt-8 mx-auto text-sm h-10">
-              Register your clinic now
-              <ArrowRightCircle className="w-4 h-4 ml-2" />
-            </Button>
-          </Link>
-        </div>
-      </ConditionalRender>
 
       <ConditionalRender condition={authenticated}>
         <div className="flex lg:block justify-center">

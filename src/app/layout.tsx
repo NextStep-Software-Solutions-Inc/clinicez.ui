@@ -12,6 +12,7 @@ import JotaiProvider from "@provider/JotaiProvider";
 import { ThemeProvider } from "@provider/theme-provider";
 import SyncTokenClient from "@components/SyncTokenClient";
 import BypassAutoplay from "@components/BypassAutoplay";
+import { V2MigrationProvider } from "@/components/migration";
 const HotJar = dynamic(() => import("@components/HotJar"), { ssr: true });
 
 export const metadata: Metadata = {
@@ -63,7 +64,9 @@ export default function RootLayout({ children }: Props) {
             <JotaiProvider>
               <SyncTokenClient />
               <SWRProvider>
-                {children}
+                <V2MigrationProvider>
+                  {children}
+                </V2MigrationProvider>
                 <SpeedInsights />
                 <Analytics />
                 <SonnerToaster richColors />

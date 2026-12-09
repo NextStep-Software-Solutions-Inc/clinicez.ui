@@ -166,9 +166,6 @@ const RootFooter = ({ version = "v1" }: FooterProps) => {
                 <Link href="/hp" className="hover:underline hover:text-primary">Our Healthcare Providers</Link>
               </li>
               <li className="">
-                <Link href="/tenants/register" className="hover:underline hover:text-primary">Be a Tenant</Link>
-              </li>
-              <li className="">
                 <Link href="/hp/apply" className="hover:underline hover:text-primary">Apply as Healthcare Provider</Link>
               </li>
             </ul>

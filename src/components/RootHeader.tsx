@@ -6,7 +6,7 @@ import RootDrawer from "./RootDrawer";
 import { Button } from "./ui/button";
 import UserAvatarWrapper from "./UserAvatarWrapper";
 import HeaderEffects from "./HeaderEffects";
-import { SignedOut, SignInButton, SignUpButton } from "@clerk/nextjs";
+import { SignedOut, SignInButton } from "@clerk/nextjs";
 import Suspend from "./Suspend";
 
 interface VersionProps {
@@ -21,6 +21,7 @@ export default function RootHeader({ className = "", version = "v1", ...rest }: 
     <header
       id="root-header"
       {...rest}
+      style={{ top: "var(--migration-banner-h, 0px)", ...rest.style }}
       className={`transition-colors duration-200 ${version !== "v2" ? "bg-[#FCF8F1]/30 backdrop-blur" : "bg-transparent"
       } ${className}`}
     >
@@ -53,9 +54,6 @@ export default function RootHeader({ className = "", version = "v1", ...rest }: 
             <Suspend>
               <SignedOut>
                 <SignInButton />
-                <SignUpButton>
-                  <Button className="mx-auto ~text-xs/sm ~h-8/10">Sign Up</Button>
-                </SignUpButton>
               </SignedOut>
               <UserAvatarWrapper />
             </Suspend>

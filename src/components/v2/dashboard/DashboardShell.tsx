@@ -142,7 +142,7 @@ export default function DashboardShell({
   return (
     <div
       data-dashboard={dashboardType}
-      className="flex h-dvh flex-col overflow-hidden bg-background/20"
+      className="flex h-[calc(100dvh-var(--migration-banner-h,0px))] flex-col overflow-hidden bg-background/20"
     >
       {/* ===== SCROLLABLE AREA (Header + Nav + Content) ===== */}
       <div className="flex flex-1 flex-col overflow-y-auto" data-scroll-root>
